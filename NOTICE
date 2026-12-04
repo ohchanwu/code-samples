@@ -1,0 +1,13 @@
+This repository contains source files and excerpts of source files from two private repositories.
+No licence is granted. No file in this repository may be used, copied, modified or distributed without the prior written permission of the copyright holder.
+
+jobcron/
+Source: the private Jobcron repository, commit 79e01d6721c6ce544a7106df4fb3f78a7aee3df2 (2026-11-27).
+The LICENSE file of that repository reads:
+
+Copyright (c) 2026 Chanwu Oh. All rights reserved.
+No permission is granted to use, copy, modify, or distribute this software without the prior written permission of the copyright holder.
+
+cha-pt/
+Source: the private Cha PT website repository, commit 46fdc1731cc81c0cfc8990858f2893975d1fc649 (2026-12-03).
+That repository has no licence file.
